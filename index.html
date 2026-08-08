@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lumora Studio Gallery</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="cursor-light" aria-hidden="true"></div>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#home" aria-label="Lumora Studio home">
+        <span class="brand-mark"></span>
+        Lumora
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" data-nav>
+        <a href="#gallery">Gallery</a>
+        <a href="#sessions">Sessions</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Book</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="hero-strip" aria-hidden="true">
+          <span>Portraits</span>
+          <span>Editorial</span>
+          <span>Products</span>
+          <span>Events</span>
+          <span>Portraits</span>
+          <span>Editorial</span>
+        </div>
+
+        <div class="hero-content reveal">
+          <p class="eyebrow">Photo studio and visual gallery</p>
+          <h1>Pictures that feel polished, alive, and ready for the spotlight.</h1>
+          <p class="hero-copy">
+            A responsive showcase for studio portraits, product scenes, and cinematic moments.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#gallery">View gallery</a>
+            <a class="button ghost" href="#contact">Book a shoot</a>
+          </div>
+        </div>
+
+        <div class="hero-frame reveal" aria-label="Featured studio photograph">
+          <img
+            src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=85"
+            alt="Photographer holding a camera in a studio setting"
+          />
+          <div class="frame-caption">
+            <span>Featured set</span>
+            <strong>Studio Light 04</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Studio specialties">
+        <div class="ticker-track">
+          <span>Portrait direction</span>
+          <span>Color grading</span>
+          <span>Set styling</span>
+          <span>Retouching</span>
+          <span>Motion stills</span>
+          <span>Campaign images</span>
+          <span>Portrait direction</span>
+          <span>Color grading</span>
+        </div>
+      </section>
+
+      <section class="section intro reveal">
+        <div>
+          <p class="eyebrow">Built for visual impact</p>
+          <h2>A studio-style landing page with motion in every layer.</h2>
+        </div>
+        <p>
+          The page blends large-format photography, animated gallery cards, sliding text, soft parallax,
+          and tap-friendly mobile controls so the work remains the main character on every screen size.
+        </p>
+      </section>
+
+      <section class="section gallery-section" id="gallery">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Selected frames</p>
+          <h2>Browse the collection</h2>
+          <div class="filter-bar" aria-label="Filter gallery">
+            <button class="filter active" type="button" data-filter="all">All</button>
+            <button class="filter" type="button" data-filter="portrait">Portrait</button>
+            <button class="filter" type="button" data-filter="product">Product</button>
+            <button class="filter" type="button" data-filter="event">Event</button>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="photo-card tall reveal" data-category="portrait">
+            <img src="https://images.unsplash.com/photo-1509967419530-da38b4704bc6?auto=format&fit=crop&w=900&q=85" alt="Studio portrait with warm light" />
+            <div class="photo-info">
+              <span>Portrait</span>
+              <strong>Amber profile</strong>
+            </div>
+          </article>
+          <article class="photo-card reveal" data-category="product">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85" alt="Minimal product photography scene" />
+            <div class="photo-info">
+              <span>Product</span>
+              <strong>Clean launch</strong>
+            </div>
+          </article>
+          <article class="photo-card wide reveal" data-category="event">
+            <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=1000&q=85" alt="Audience lights at a live event" />
+            <div class="photo-info">
+              <span>Event</span>
+              <strong>Stage pulse</strong>
+            </div>
+          </article>
+          <article class="photo-card reveal" data-category="portrait">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=85" alt="Editorial portrait in soft light" />
+            <div class="photo-info">
+              <span>Portrait</span>
+              <strong>Soft editorial</strong>
+            </div>
+          </article>
+          <article class="photo-card reveal" data-category="product">
+            <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=900&q=85" alt="Styled chair product photo" />
+            <div class="photo-info">
+              <span>Product</span>
+              <strong>Object study</strong>
+            </div>
+          </article>
+          <article class="photo-card tall reveal" data-category="event">
+            <img src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&w=900&q=85" alt="People enjoying a night event" />
+            <div class="photo-info">
+              <span>Event</span>
+              <strong>After dark</strong>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section sessions" id="sessions">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Studio services</p>
+          <h2>Sessions made for people, brands, and moments.</h2>
+        </div>
+
+        <div class="session-grid">
+          <article class="session reveal">
+            <span class="session-number">01</span>
+            <h3>Portrait Studio</h3>
+            <p>Directed shoots with styling, lighting, and a calm studio rhythm.</p>
+          </article>
+          <article class="session reveal">
+            <span class="session-number">02</span>
+            <h3>Product Sets</h3>
+            <p>Sharp, polished images built for launches, catalogs, and campaigns.</p>
+          </article>
+          <article class="session reveal">
+            <span class="session-number">03</span>
+            <h3>Event Stories</h3>
+            <p>Atmospheric coverage that keeps the energy and detail of the room.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section process" id="process">
+        <div class="process-image reveal">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=85" alt="Camera lens in a photography studio" />
+        </div>
+        <div class="process-copy reveal">
+          <p class="eyebrow">How it works</p>
+          <h2>Plan the look, shoot the story, deliver the gallery.</h2>
+          <ul class="steps">
+            <li><span>01</span> Moodboard and shot list</li>
+            <li><span>02</span> Guided shoot day</li>
+            <li><span>03</span> Edited online gallery</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="contact-panel reveal">
+          <p class="eyebrow">Ready for your close-up?</p>
+          <h2>Book a photo session that makes your pictures stand out.</h2>
+          <form class="booking-form">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              <span>Session type</span>
+              <select name="session">
+                <option>Portrait</option>
+                <option>Product</option>
+                <option>Event</option>
+              </select>
+            </label>
+            <button class="button primary" type="submit">Send request</button>
+            <p class="form-note" data-form-note aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
