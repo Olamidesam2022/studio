@@ -87,27 +87,26 @@ body.has-pointer .cursor-light {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
+  font-size: 1.05rem;
   font-weight: 800;
   letter-spacing: 0;
 }
 
-.brand-mark {
-  width: 18px;
-  height: 18px;
-  border: 2px solid currentColor;
-  border-radius: 50%;
-  position: relative;
+.brand-logo {
+  display: block;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 auto;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.3));
 }
 
-.brand-mark::after {
-  content: "";
-  position: absolute;
-  width: 6px;
-  height: 6px;
-  inset: 4px;
-  background: currentColor;
-  border-radius: 50%;
+.site-header.is-scrolled .brand-logo {
+  filter: none;
+}
+
+.brand-name {
+  line-height: 1;
 }
 
 .site-nav {
